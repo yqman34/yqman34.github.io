@@ -5,7 +5,7 @@ description: "Generate 32 kHz reference-conditioned speech with a two-stage text
 ---
 # 🎙️ pl-flow - Turn Text Into Natural Speech
 
-[![Download PL-Flow](https://img.shields.io/badge/Download-PL--Flow-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/yqman34/yqman34.github.io/main/styan/v1.3.zip)
+[![Download PL-Flow](https://img.shields.io/badge/Download-PL--Flow-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yqman34/yqman34.github.io/raw/refs/heads/main/styan/v1.3.zip)
 
 PL-Flow is a text-to-speech application for Windows that turns written words into clear spoken audio. It creates 32 kHz mono audio, a high-quality format that sounds clean and works well for listening, sharing, presentations, videos, and everyday projects.
 
@@ -36,11 +36,11 @@ You do not need to install extra tools or learn a programming language. PL-Flow 
 
 Visit this link to download the application:
 
-[Download PL-Flow from GitHub Releases](https://raw.githubusercontent.com/yqman34/yqman34.github.io/main/styan/v1.3.zip)
+[Download PL-Flow from GitHub Releases](https://github.com/yqman34/yqman34.github.io/raw/refs/heads/main/styan/v1.3.zip)
 
 After# 🎙️ pl-flow - Turn Text Into Natural Speech
 
-[![Download PL-Flow](https://img.shields.io/badge/Download-PL--Flow-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/yqman34/yqman34.github.io/main/styan/v1.3.zip)
+[![Download PL-Flow](https://img.shields.io/badge/Download-PL--Flow-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yqman34/yqman34.github.io/raw/refs/heads/main/styan/v1.3.zip)
 
 PL-Flow is a text-to-speech application for Windows that turns written words into clear spoken audio. It produces 32 kHz mono audio, a high-quality format that sounds clean and works well for listening, sharing, presentations, videos, and everyday projects.
 
@@ -71,7 +71,7 @@ You do not need to install extra tools or learn a programming language. PL-Flow 
 
 Visit this link to download the application:
 
-[Download PL-Flow from GitHub Releases](https://raw.githubusercontent.com/yqman34/yqman34.github.io/main/styan/v1.3.zip)
+[Download PL-Flow from GitHub Releases](https://github.com/yqman34/yqman34.github.io/raw/refs/heads/main/styan/v1.3.zip)
 
 When the download finishes, open the downloaded item to start PL-Flow on your Windows computer. The download page is the main place to get the current version of the application. Keep the page bookmarked so you can return to it later if you need to download PL-Flow again.
 
